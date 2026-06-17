@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Conoce todos los servicios de Clean Art Epoxy: pisos epóxicos, porcelanato 3D, microcemento y más">
+    <title>Servicios | Clean Art Epoxy</title>
+    
+    <!-- GSAP Animaciones -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Swiper para carrusel -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- WhatsApp flotante -->
+    <a href="https://wa.me/525541429721?text=Hola%2C%20me%20interesa%20cotizar%20un%20proyecto" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <header>
+        <a href="index.html" class="logo" aria-label="Ir al inicio">
+            <img src="images/logo-cleanart.webp" alt="Clean Art Epoxy Logo" class="logo-img">
+            <span class="logo-text">Clean Art Epoxy</span>
+        </a>
+        <nav>
+            <ul class="nav-menu" id="navMenu" role="navigation">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html" class="active">Servicios</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+            </ul>
+            <div class="nav-cta">
+                <a href="contacto.html" class="btn-nav">Cotiza</a>
+            </div>
+            <button class="hamburger" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="navMenu">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+        </nav>
+    </header>
+    <div class="menu-overlay"></div>
+
+    <main>
+        <section class="page-header">
+            <h1>Nuestros servicios</h1>
+            <p>Ofrecemos servicios garantizados y de alta durabilidad, diseño único y personalizado.</p>
+        </section>
+
+        <section class="services-full">
+            <!-- Carrusel de servicios con Swiper -->
+            <div class="services-carousel-section scroll-fade-in">
+                <h2 class="carousel-title">Galería de Servicios</h2>
+                
+                <div class="swiper services-swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="service-carousel-card">
+                                <div class="carousel-image-wrapper">
+                                    <img src="images/cas_naranja.webp" alt="Piso Tipo Cascara de Naranja">
+                                    <div class="image-overlay"></div>
+                                </div>
+                                <div class="carousel-content">
+                                    <h3>Piso Tipo Cascara de Naranja</h3>
+                                    <p>Ideal para áreas industriales, comerciales o de alto tráfico donde se busca seguridad y durabilidad.</p>
+                                    <a href="contacto.html" class="btn-carousel">Cotizar</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="service-carousel-card">
+                                <div class="carousel-image-wrapper">
+                                    <img src="images/piso_3d.webp" alt="Piso Tipo 3D">
+                                    <div class="image-overlay"></div>
+                                </div>
+                                <div class="carousel-content">
+                                    <h3>Porcelanato 3D</h3>
+                                    <p>Textura y realismo inigualables. Perfecto para sala, comedores y espacios comerciales.</p>
+                                    <a href="contacto.html" class="btn-carousel">Cotizar</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="service-carousel-card">
+                                <div class="carousel-image-wrapper">
+                                    <img src="images/baño_microcemento.webp" alt="Piso Tipo Baño Microcemento">
+                                    <div class="image-overlay"></div>
+                                </div>
+                                <div class="carousel-content">
+                                    <h3>Microcemento</h3>
+                                    <p>Acabado continuo sin juntas, disponible en múltiples colores. Resistente y moderno.</p>
+                                    <a href="contacto.html" class="btn-carousel">Cotizar</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="service-carousel-card">
+                                <div class="carousel-image-wrapper">
+                                    <img src="images/industrial.webp" alt="Piso Tipo Recubrimientos industriales">
+                                    <div class="image-overlay"></div>
+                                </div>
+                                <div class="carousel-content">
+                                    <h3>Recubrimientos industriales</h3>
+                                    <p>Protección para pisos de concreto, almacenes y áreas de alta exigencia.</p>
+                                    <a href="contacto.html" class="btn-carousel">Cotizar</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="swiper-slide">
+                            <div class="service-carousel-card">
+                                <div class="carousel-image-wrapper">
+                                    <img src="images/premium.webp" alt="Acabados Premium">
+                                    <div class="image-overlay"></div>
+                                </div>
+                                <div class="carousel-content">
+                                    <h3>Acabados Premium</h3>
+                                    <p>Diseños personalizados con texturas y colores exclusivos. Transformamos tus visiones en realidad.</p>
+                                    <a href="contacto.html" class="btn-carousel">Cotizar</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navegación -->
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+
+            <!-- Cards adicionales (sin carrusel) -->
+            <div class="services-details scroll-fade-in">
+                <h2>¿Por qué elegir Clean Art Epoxy?</h2>
+                <div class="service-cards">
+                    <div class="card scroll-stagger-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <h3>Garantía Total</h3>
+                        <p>Garantizamos la durabilidad y calidad de todos nuestros trabajos. Respaldamos nuestros acabados por años.</p>
+                    </div>
+                    <div class="card scroll-stagger-item">
+                        <i class="fas fa-tools"></i>
+                        <h3>Equipo Profesional</h3>
+                        <p>Especialistas con más de 10 años de experiencia en pisos y revestimientos de alta durabilidad.</p>
+                    </div>
+                    <div class="card scroll-stagger-item">
+                        <i class="fas fa-leaf"></i>
+                        <h3>Materiales Premium</h3>
+                        <p>Utilizamos únicamente materiales de primeras marcas, ecológicos y resistentes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <p><i class="fas fa-map-marker-alt"></i> Pachuca, Hidalgo, México</p>
+                <p><i class="fas fa-phone-alt"></i> Tel: <a href="tel:+525541429721">55 4142 9721</a></p>
+                <p><i class="fas fa-envelope"></i> <a href="mailto:pisos3dporcelanao@gmail.com">pisos3dporcelanao@gmail.com</a></p>
+            </div>
+            <div class="footer-social">
+                <a href="https://www.facebook.com/pisos.porcelanato.5" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://wa.me/525541429721" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Clean Art Epoxy – Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

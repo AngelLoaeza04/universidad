@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Clean Art Epoxy – Especialistas en pisos de porcelanato 3D, resinas epóxicas y microcemento en Pachuca, Hidalgo. Cotiza tu proyecto.">
+    <meta name="keywords" content="pisos de porcelanato 3D, resinas epóxicas, microcemento, recubrimientos industriales, Clean Art Epoxy">
+    <meta name="author" content="Ángel Brael Ramírez Loaeza">
+    <meta name="robots" content="index, follow">
+    <title>Clean Art Epoxy | Pisos de Porcelanato 3D y Resinas Epóxicas</title>
+    
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link rel="preload" as="image" href="images/ima_proyecto.webp" fetchpriority="high">
+    
+    <!-- Font Awesome diferido -->
+    <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"></noscript>
+    
+    <!-- Google Fonts con display swap -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Scripts con defer (no bloquean) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+
+    <!-- Splash screen con salida rápida -->
+    <div class="splash-screen" id="splashScreen">
+        <div class="splash-content">
+            <div class="splash-logo">
+                <img src="images/logo-cleanart.webp" alt="Clean Art Epoxy Logo" width="180" height="180" loading="eager" fetchpriority="high">
+            </div>
+            <h1 class="splash-title">Clean Art Epoxy</h1>
+            <p class="splash-subtitle">Pisos de porcelanato 3D y resinas epóxicas</p>
+            <div class="splash-loader"><div class="loader-bar"></div></div>
+        </div>
+    </div>
+
+    <a href="https://wa.me/525541429721?text=Hola%2C%20me%20interesa%20cotizar%20un%20proyecto%20de%20pisos" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+    <header>
+        <a href="index.html" class="logo">
+            <img src="images/logo-cleanart.webp" alt="Clean Art Epoxy Logo" class="logo-img" width="48" height="48" loading="eager">
+            <span class="logo-text">Clean Art Epoxy</span>
+        </a>
+        <nav>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+            </ul>
+            <div class="nav-cta"><a href="contacto.html" class="btn-nav">Cotiza</a></div>
+            <button class="hamburger" aria-label="Menú" aria-expanded="false" aria-controls="navMenu"><i class="fas fa-bars"></i></button>
+        </nav>
+    </header>
+    <div class="menu-overlay"></div>
+
+    <main>
+        <section class="hero scroll-slide-left">
+            <div class="hero-content scroll-fade-in">
+                <h1>Pisos de porcelanato 3D y resinas epóxicas</h1>
+                <p>Transformamos tus espacios con acabados de alta durabilidad y diseño único, así como la capacitación continua a nuestros trabajadores.</p>
+            </div>
+            <div class="hero-image scroll-scale-in">
+                <picture>
+                    <source srcset="images/ima_proyecto.webp" type="image/webp">
+                    <img src="images/ima_proyecto.webp" alt="Piso de porcelanato 3D" width="800" height="500" loading="eager" fetchpriority="high" decoding="async">
+                </picture>
+            </div>
+        </section>
+
+        <section class="services-highlight scroll-fade-in">
+            <h2>Nuestros servicios</h2>
+            <div class="service-cards">
+                <div class="card scroll-stagger-item">
+                    <picture><source srcset="images/ima_dos.webp" type="image/webp"><img src="images/ima_dos.webp" alt="Piso epóxico" width="320" height="220" loading="lazy" decoding="async"></picture>
+                    <h3>Pisos epóxicos</h3>
+                    <p>Resistentes a químicos, tránsito pesado y fáciles de limpiar.</p>
+                </div>
+                <div class="card scroll-stagger-item">
+                    <picture><source srcset="images/ima_porcelanato.webp" type="image/webp"><img src="images/ima_porcelanato.webp" alt="Porcelanato 3D" width="320" height="220" loading="lazy" decoding="async"></picture>
+                    <h3>Porcelanato 3D</h3>
+                    <p>Acabados hiperrealistas, ideales para salas, comedores y oficinas.</p>
+                </div>
+                <div class="card scroll-stagger-item">
+                    <picture><source srcset="images/ima_microcemento.webp" type="image/webp"><img src="images/ima_microcemento.webp" alt="Microcemento" width="320" height="220" loading="lazy" decoding="async"></picture>
+                    <h3>Microcemento</h3>
+                    <p>Acabado continuo, moderno y sin juntas. Perfecto para interiores.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="about scroll-fade-in">
+            <div class="about-text scroll-slide-right">
+                <h2>Experiencia y calidad en cada proyecto</h2>
+                <p>Con más de 10 años en el mercado, Clean Art Epoxy garantiza acabados profesionales y atención personalizada. Trabajamos con materiales de primeras marcas y ofrecemos garantía en todos nuestros trabajos (imagen de nuestro trabajo realizado en el AIFA).</p>
+                <a href="servicios.html" class="btn-secondary">Conoce más</a>
+            </div>
+            <div class="about-image scroll-scale-in">
+                <picture><source srcset="images/ima_uno.webp" type="image/webp"><img src="images/ima_uno.webp" alt="Proyecto Clean Art Epoxy" width="600" height="450" loading="lazy" decoding="async"></picture>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-info">
+                <p><i class="fas fa-map-marker-alt"></i> Pachuca, Hidalgo, México</p>
+                <p><i class="fas fa-phone-alt"></i> Tel: <a href="tel:+525541429721">55 4142 9721</a></p>
+                <p><i class="fas fa-envelope"></i> <a href="mailto:pisos3dporcelanao@gmail.com">pisos3dporcelanao@gmail.com</a></p>
+            </div>
+            <div class="footer-social">
+                <a href="https://www.facebook.com/pisos.porcelanato.5" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://wa.me/525541429721" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 Clean Art Epoxy – Todos los derechos reservados.</p></div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>
